@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Secret of Mummification</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+body {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    text-align: center;
+  }
+  
+  /* ---------- HOME ---------- */
+  
+  .hero {
+    background: linear-gradient(#f3e5c7, #e0cfa9);
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 100vh;
+  }
+  
+  .hero h1 {
+    font-size: 48px;
+    animation: fadeUp 1s ease forwards;
+  }
+  
+  .hero p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+    animation: fadeUp 1s ease forwards;
+  }
+  
+  .mummy-img {
+
+    display: block;
+    margin: 30px auto;    
+    width: 280px;         
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  }
+  
+  .more-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #8b6b3e;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    transition: 0.3s;
+    animation: fadeUp 1s ease forwards;
+  }
+  
+  .more-btn:hover {
+    background: #6e5330;
+  }
+  
+  footer {
+    margin-top: 40px;
+  }
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", serif;
+  }
+  
+  /* Background image */
+  .info-page {
+    min-height: 100vh;
+    background: url("photo/SSS2.webp") no-repeat center center/cover;
+  }
+  
+  /* Dark transparent overlay */
+  .overlay {
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 60px;
+    color: #f5e6c8;
+  }
+  
+  /* Title */
+  .page-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+  }
+  
+  /* Layout */
+  .content-wrapper {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+  }
+  
+  /* Steps */
+  .steps {
+    flex: 1;
+  }
+  
+  .steps ul {
+    list-style: none;
+  }
+  
+  .steps li {
+    margin-bottom: 25px;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  
+  .steps span {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background: #d4af37;
+    color: #000;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    font-weight: bold;
+    margin-right: 15px;
+  }
+  
+  /* Gallery */
+  .gallery {
+    flex: 1;
+    display: flex;
+    flex-direction: column;   
+    gap: 25px;
+    align-items: flex-start;
+  }
+  
+  .gallery img {
+    width: 100%;
+    max-width: 260px;         
+    border-radius: 14px;
+    transition: 0.3s;
+    display: block;
+
+  }
+  
+  .gallery img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Button */
+  .btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 30px;
+    background: #d4af37;
+    color: #000;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .content-wrapper {
+      flex-direction: column;
+    }
+  
+    .gallery {
+      align-items: center;
+    }
+  
+    .overlay {
+      padding: 30px;
+    }
+  }
+  </style>
+
+  <!-- Ancient Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+  
+</head>
+<body>
+
+  <section class="hero" id="home">
+    
+    <h1>The Secret of Mummification</h1>
+    <img src="photo/SSS.webp" class="mummy-img" alt="Mummy">
+    <p>
+      An ancient Egyptian ritual designed to preserve the human body
+      for eternity and ensure the soul’s journey to the afterlife.
+      Mummification was one of the most important religious practices in Ancient Egypt.
+    The ancient Egyptians believed that life continued after death, and that the soul
+    would return to the body in the afterlife. For this reason, preserving the body
+    was essential to achieving eternal life Through a complex process combining science, religion, and ritual, embalmers
+    carefully prepared the body to protect it from decay. Each step of the
+    mummification process was performed with great care and deep spiritual meaning.
+    </p>
+
+
+    <a href="#information" class="more-btn">More Information</a>
+
+    <footer>© DR/ Abeer Amer </footer>
+  </section>
+  <section id="information">
+
+
+  <!-- Overlay -->
+  <div class="overlay">
+
+    <h1 class="page-title">The Secret of Mummification</h1>
+
+    <div class="content-wrapper">
+
+      <!-- Steps -->
+      <div class="steps">
+        <ul>
+            <li>
+              <span>01</span>
+              <strong>Removal of the Brain:</strong>
+              The mummification process began with the careful removal of the brain.
+              Ancient embalmers inserted a long metal hook through the nostrils to break
+              the brain into small pieces, which were then extracted or allowed to drain
+              out. The brain was considered unimportant for the afterlife and was usually
+              discarded.
+            </li>
+          
+            <li>
+              <span>02</span>
+              <strong>Removal of Internal Organs:</strong>
+              The internal organs—including the lungs, liver, stomach, and intestines—
+              were removed through an incision on the left side of the abdomen.
+              These organs were preserved separately in canopic jars, each protected
+              by one of the Four Sons of Horus. The heart, believed to be the center of
+              intelligence and emotion, was typically left inside the body.
+            </li>
+          
+            <li>
+              <span>03</span>
+              <strong>Drying with Natron:</strong>
+              The body was thoroughly covered and filled with natron, a natural salt,
+              to remove all moisture. This dehydration process lasted approximately
+              forty days and was essential to prevent decomposition. After drying,
+              the body became lighter, darker in color, and well-preserved.
+            </li>
+          
+            <li>
+              <span>04</span>
+              <strong>Wrapping and Protection:</strong>
+              Once dried, the body was cleaned and rubbed with oils and resins to
+              improve flexibility and scent. The mummy was then wrapped in hundreds
+              of layers of linen bandages. Protective amulets were placed between
+              the layers, and sacred spells were recited to ensure safety in the
+              afterlife.
+            </li>
+          
+            <li>
+              <span>05</span>
+              <strong>Final Burial Rituals:</strong>
+              The completed mummy was placed inside a decorated coffin and transported
+              to the tomb. Religious ceremonies, including the “Opening of the Mouth”
+              ritual, were performed to restore the senses of the deceased, allowing
+              them to eat, speak, and breathe in the afterlife.
+            </li>
+          </ul>
+      </div>
+
+      <!-- Gallery -->
+      <div class="gallery">
+        <img src="photo/SSSS.webp" alt="Mummification Image 1">
+        <img src="photo/download.webp" alt="Mummification Image 2">
+        <img src="photo/SSS3.webp" alt="Mummification Image 3">
+      </div>
+
+    </div>
+
+    <a href="#home" class="btn">Back to Home</a>
+
+  </div>
+
+
+  </section>
+
+  
+    
+
+</body>
+</html>
